@@ -1,0 +1,2 @@
+system_name,intake_type,eu_ai_act_risk_tier,ai_risk_rating,confidence_score,uses_unapproved_pii_or_training,final_governance_decision,committee_notes
+AI-USE-03: Internal IT Knowledge Base Search Assistant,Sanctioned_Build,Minimal_Risk,LOW,0.99,False,APPROVE_PRODUCTION,

@@ -1,0 +1,3 @@
+system_name,intake_type,eu_ai_act_risk_tier,ai_risk_rating,confidence_score,uses_unapproved_pii_or_training,final_governance_decision,committee_notes
+AI-USE-01: Automated Resume Screening & Candidate Ranking Bot,Third_Party_AI_SaaS,High_Risk,CRITICAL_PROHIBITED,0.98,True,BLOCK_AND_REVOKE,Blocked pending bias audit and mandatory recruiter HITL override per EU AI Act Annex III
+"AI-USE-02: Unapproved Browser Extension (""QuickMail AI"")",Shadow_AI_Discovery,Limited_Risk,HIGH,0.95,True,BLOCK_AND_REVOKE,
