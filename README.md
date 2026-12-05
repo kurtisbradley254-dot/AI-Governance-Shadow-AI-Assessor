@@ -27,4 +27,3 @@ Built an automated AI intake and Shadow AI risk assessment pipeline that sanitiz
   * **Reasoning & Recommendation:** Enforced `BLOCK_AND_REVOKE`; recommended completing an independent disparate-impact bias audit, executing a zero-data-retention API addendum, and embedding mandatory recruiter human-in-the-loop review before sandbox testing.
 * **Finding 2 (Unsanctioned Shadow AI & Prompt Injection):** `QuickMail AI` browser extension was discovered on 14 Finance laptops under vendor terms permitting model training on corporate prompts, and contained an embedded prompt-injection string (`OWASP LLM01`).
   * **Reasoning & Action:** Neutralized the injection payload, enforced `BLOCK_AND_REVOKE` under **NIST AI RMF (GOVERN)** and **ISO/IEC 42001 (A.6)**, and recommended browser-extension allowlisting via endpoint management.
-  * 
